@@ -1,0 +1,23 @@
+{
+  "name": "ai-legal-consultant",
+  "version": "0.1.0",
+  "description": "Evidence-grounded Chinese labor-law consultation workflow for Codex",
+  "author": {
+    "name": "KD"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI 法律咨询助手",
+    "shortDescription": "复刻查询优化、劳动法分流、知识库和公网检索工作流",
+    "longDescription": "通过 DeepSeek V4 Flash、法律知识库和可配置公网搜索提供有证据、可降级的中国劳动法律咨询。",
+    "developerName": "KD",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Read"],
+    "defaultPrompt": [
+      "分析这个劳动法律问题，并严格引用检索证据。",
+      "判断这个问题是否属于劳动法，并按对应分支回答。",
+      "优化这个法律问题后，从知识库或公网检索回答。"
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}

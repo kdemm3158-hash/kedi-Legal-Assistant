@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #20241f;
+  --muted: #6c716a;
+  --paper: #f7f5ef;
+  --line: #dedbd1;
+  --green: #1f5140;
+  --green-soft: #e5eee9;
+  --gold: #b9934a;
+}
+
+* { box-sizing: border-box; }
+html, body { min-height: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+button, textarea { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }

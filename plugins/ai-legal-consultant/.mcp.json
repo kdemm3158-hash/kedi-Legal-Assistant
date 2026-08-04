@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "aiLegalConsultant": {
+      "title": "AI 法律咨询助手",
+      "description": "执行带知识库、公网检索和安全降级的中国劳动法律咨询工作流。",
+      "cwd": ".",
+      "command": "node",
+      "args": [
+        "./server/node/mcp.mjs"
+      ]
+    }
+  }
+}

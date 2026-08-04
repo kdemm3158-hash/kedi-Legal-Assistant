@@ -1,0 +1,7 @@
+interface:
+  display_name: "中国劳动法律咨询"
+  short_description: "Grounded Chinese labor-law workflow with cited evidence"
+  default_prompt: "Use $consult-chinese-labor-law to answer this Chinese labor-law question with cited evidence."
+
+policy:
+  allow_implicit_invocation: true

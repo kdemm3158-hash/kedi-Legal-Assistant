@@ -1,0 +1,20 @@
+{
+  "name": "ai-legal-assistant-local",
+  "interface": {
+    "displayName": "AI 法律咨询助手（本地）"
+  },
+  "plugins": [
+    {
+      "name": "ai-legal-consultant",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ai-legal-consultant"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

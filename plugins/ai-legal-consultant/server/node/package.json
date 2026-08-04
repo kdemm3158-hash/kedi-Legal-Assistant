@@ -1,0 +1,18 @@
+{
+  "name": "@kd/ai-legal-consultant-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build:corpus": "node ../../scripts/build-law-corpus.mjs",
+    "test": "node --test test/*.test.mjs",
+    "start": "node mcp.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.30.0",
+    "zod": "4.4.3"
+  }
+}
