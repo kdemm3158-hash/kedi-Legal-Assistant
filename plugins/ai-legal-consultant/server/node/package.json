@@ -8,6 +8,7 @@
   },
   "scripts": {
     "build:corpus": "node ../../scripts/build-law-corpus.mjs",
+    "eval": "node eval/run.mjs",
     "test": "node --test test/*.test.mjs",
     "start": "node mcp.mjs"
   },

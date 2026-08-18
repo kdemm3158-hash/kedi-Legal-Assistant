@@ -11,6 +11,8 @@
     "start": "node --use-env-proxy node_modules/next/dist/bin/next start -p 3001",
     "test": "npm run test:workflow && next build",
     "test:workflow": "npm --prefix plugins/ai-legal-consultant/server/node test",
+    "eval:workflow": "npm --prefix plugins/ai-legal-consultant/server/node run eval",
+    "eval:workflow:live": "node --env-file=.env.local plugins/ai-legal-consultant/server/node/eval/run.mjs --live-routing",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
     "db:generate": "drizzle-kit generate"
   },
